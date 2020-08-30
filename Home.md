@@ -1,2 +1,2 @@
-# Averngers Repo
+# Avergers Repo
 Bienvenidos a la wiki de los Avenger
